@@ -1,0 +1,6 @@
+{
+  "name": "CogniMetric 180",
+  "description": "A 30-question, 180-mark IQ and cognitive reasoning assessment with visual matrix puzzles, bilingual English/Hindi support, and detailed domain analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
